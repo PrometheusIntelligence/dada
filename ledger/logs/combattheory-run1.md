@@ -135,3 +135,6 @@ Statements of meaning: thirty ideas, six fields, one colour each. Artist questio
 
 ## Graph (text)
 `rand2 → mb`, `rand2 → albers`, `samBreak -.-> mb` (applied), `tufteV` (instrument, kept), `lupiDear -.-> tufteV` (declined). Visited: rand2, mb, albers, samBreak, tufteV. Kept: all five.
+
+## 6. After delivery: a spacing and copy pass
+Applied after the panel, measured and not re-judged. Phone: `.wrap{padding:0 14px}` had reset the vertical padding of every section, so content touched the header band; now only the sides are set (measured: content starts 26px below the header). Desktop: header text and body text sat on different left edges on About, Sources and Data; they now share one. The status link sits on its own line. Headings balance. Status wording no longer says "for this site" twice; repository bylines read "Ancient practice", not "No single date · Ancient practice; the term is much later". `check_floor.py` still 12/12 on all 37 pages.
